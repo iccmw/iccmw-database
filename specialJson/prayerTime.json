@@ -22697,25 +22697,25 @@
 				"dayName": "Sunday",
 				"arabicDay": "20",
 				"Sunrise": {
-					"time": "07:01 AM",
+					"time": "07:01",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:23 AM",
+						"time": "05:23",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:45 AM",
+						"time": "11:45",
 						"clock": "AM",
 						"notification": true
 					},
@@ -22768,25 +22768,25 @@
 				"dayName": "Monday",
 				"arabicDay": "21",
 				"Sunrise": {
-					"time": "07:02 AM",
+					"time": "07:02",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:24 AM",
+						"time": "05:24",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:46 AM",
+						"time": "11:46",
 						"clock": "AM",
 						"notification": true
 					},
@@ -22839,25 +22839,25 @@
 				"dayName": "Tuesday",
 				"arabicDay": "22",
 				"Sunrise": {
-					"time": "07:03 AM",
+					"time": "07:03",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:25 AM",
+						"time": "05:25",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:46 AM",
+						"time": "11:46",
 						"clock": "AM",
 						"notification": true
 					},
@@ -22910,25 +22910,25 @@
 				"dayName": "Wednesday",
 				"arabicDay": "23",
 				"Sunrise": {
-					"time": "07:04 AM",
+					"time": "07:04",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:26 AM",
+						"time": "05:26",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:47 AM",
+						"time": "11:47",
 						"clock": "AM",
 						"notification": true
 					},
@@ -22981,25 +22981,25 @@
 				"dayName": "Thursday",
 				"arabicDay": "24",
 				"Sunrise": {
-					"time": "07:05 AM",
+					"time": "07:05",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:26 AM",
+						"time": "05:26",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:47 AM",
+						"time": "11:47",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23052,25 +23052,25 @@
 				"dayName": "Friday",
 				"arabicDay": "25",
 				"Sunrise": {
-					"time": "07:06 AM",
+					"time": "07:06",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:27 AM",
+						"time": "05:27",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:47 AM",
+						"time": "11:47",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23123,25 +23123,25 @@
 				"dayName": "Saturday",
 				"arabicDay": "26",
 				"Sunrise": {
-					"time": "07:07 AM",
+					"time": "07:07",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:28 AM",
+						"time": "05:28",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:48 AM",
+						"time": "11:48",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23194,25 +23194,25 @@
 				"dayName": "Sunday",
 				"arabicDay": "27",
 				"Sunrise": {
-					"time": "07:07 AM",
+					"time": "07:07",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:29 AM",
+						"time": "05:29",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:48 AM",
+						"time": "11:48",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23265,25 +23265,25 @@
 				"dayName": "Monday",
 				"arabicDay": "28",
 				"Sunrise": {
-					"time": "07:08 AM",
+					"time": "07:08",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:30 AM",
+						"time": "05:30",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:49 AM",
+						"time": "11:49",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23336,25 +23336,25 @@
 				"dayName": "Tuesday",
 				"arabicDay": "29",
 				"Sunrise": {
-					"time": "07:09 AM",
+					"time": "07:09",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:30 AM",
+						"time": "05:30",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:49 AM",
+						"time": "11:49",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23407,25 +23407,25 @@
 				"dayName": "Wednesday",
 				"arabicDay": "1 - RAJAB",
 				"Sunrise": {
-					"time": "07:10 AM",
+					"time": "07:10",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:31 AM",
+						"time": "05:31",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:50 AM",
+						"time": "11:50",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23478,25 +23478,25 @@
 				"dayName": "Thursday",
 				"arabicDay": "2",
 				"Sunrise": {
-					"time": "07:11 AM",
+					"time": "07:11",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:32 AM",
+						"time": "05:32",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:50 AM",
+						"time": "11:50",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23549,25 +23549,25 @@
 				"dayName": "Friday",
 				"arabicDay": "3",
 				"Sunrise": {
-					"time": "07:12 AM",
+					"time": "07:12",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:33 AM",
+						"time": "05:33",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:51 AM",
+						"time": "11:51",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23620,25 +23620,25 @@
 				"dayName": "Saturday",
 				"arabicDay": "4",
 				"Sunrise": {
-					"time": "07:12 AM",
+					"time": "07:12",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:33 AM",
+						"time": "05:33",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:51 AM",
+						"time": "11:51",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23691,25 +23691,25 @@
 				"dayName": "Sunday",
 				"arabicDay": "5",
 				"Sunrise": {
-					"time": "07:13 AM",
+					"time": "07:13",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:34 AM",
+						"time": "05:34",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:52 AM",
+						"time": "11:52",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23762,25 +23762,25 @@
 				"dayName": "Monday",
 				"arabicDay": "6",
 				"Sunrise": {
-					"time": "07:14 AM",
+					"time": "07:14",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:35 AM",
+						"time": "05:35",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:52 AM",
+						"time": "11:52",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23833,25 +23833,25 @@
 				"dayName": "Tuesday",
 				"arabicDay": "7",
 				"Sunrise": {
-					"time": "07:14 AM",
+					"time": "07:14",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:35 AM",
+						"time": "05:35",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:53 AM",
+						"time": "11:53",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23904,25 +23904,25 @@
 				"dayName": "Wednesday",
 				"arabicDay": "8",
 				"Sunrise": {
-					"time": "07:15 AM",
+					"time": "07:15",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:36 AM",
+						"time": "05:36",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:53 AM",
+						"time": "11:53",
 						"clock": "AM",
 						"notification": true
 					},
@@ -23975,25 +23975,25 @@
 				"dayName": "Thursday",
 				"arabicDay": "9",
 				"Sunrise": {
-					"time": "07:16 AM",
+					"time": "07:16",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:36 AM",
+						"time": "05:36",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:54 AM",
+						"time": "11:54",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24046,25 +24046,25 @@
 				"dayName": "Friday",
 				"arabicDay": "10",
 				"Sunrise": {
-					"time": "07:16 AM",
+					"time": "07:16",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:37 AM",
+						"time": "05:37",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:54 AM",
+						"time": "11:54",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24117,25 +24117,25 @@
 				"dayName": "Saturday",
 				"arabicDay": "11",
 				"Sunrise": {
-					"time": "07:17 AM",
+					"time": "07:17",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:37 AM",
+						"time": "05:37",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:55 AM",
+						"time": "11:55",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24188,25 +24188,25 @@
 				"dayName": "Sunday",
 				"arabicDay": "12",
 				"Sunrise": {
-					"time": "07:17 AM",
+					"time": "07:17",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:38 AM",
+						"time": "05:38",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:55 AM",
+						"time": "11:55",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24259,25 +24259,25 @@
 				"dayName": "Monday",
 				"arabicDay": "13",
 				"Sunrise": {
-					"time": "07:18 AM",
+					"time": "07:18",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:38 AM",
+						"time": "05:38",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:56 AM",
+						"time": "11:56",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24330,25 +24330,25 @@
 				"dayName": "Tuesday",
 				"arabicDay": "14",
 				"Sunrise": {
-					"time": "07:18 AM",
+					"time": "07:18",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:39 AM",
+						"time": "05:39",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:56 AM",
+						"time": "11:56",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24401,25 +24401,25 @@
 				"dayName": "Wednesday",
 				"arabicDay": "15",
 				"Sunrise": {
-					"time": "07:18 AM",
+					"time": "07:18",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:39 AM",
+						"time": "05:39",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:57 AM",
+						"time": "11:57",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24472,25 +24472,25 @@
 				"dayName": "Thursday",
 				"arabicDay": "16",
 				"Sunrise": {
-					"time": "07:19 AM",
+					"time": "07:19",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:40 AM",
+						"time": "05:40",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:57 AM",
+						"time": "11:57",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24543,25 +24543,25 @@
 				"dayName": "Friday",
 				"arabicDay": "17",
 				"Sunrise": {
-					"time": "07:19 AM",
+					"time": "07:19",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:40 AM",
+						"time": "05:40",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:57 AM",
+						"time": "11:57",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24614,25 +24614,25 @@
 				"dayName": "Saturday",
 				"arabicDay": "18",
 				"Sunrise": {
-					"time": "07:19 AM",
+					"time": "07:19",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:40 AM",
+						"time": "05:40",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:58 AM",
+						"time": "11:58",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24685,25 +24685,25 @@
 				"dayName": "Sunday",
 				"arabicDay": "19",
 				"Sunrise": {
-					"time": "07:20 AM",
+					"time": "07:20",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:41 AM",
+						"time": "05:41",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:58 AM",
+						"time": "11:58",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24756,25 +24756,25 @@
 				"dayName": "Monday",
 				"arabicDay": "20",
 				"Sunrise": {
-					"time": "07:20 AM",
+					"time": "07:20",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:41 AM",
+						"time": "05:41",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:59 AM",
+						"time": "11:59",
 						"clock": "AM",
 						"notification": true
 					},
@@ -24827,25 +24827,25 @@
 				"dayName": "Tuesday",
 				"arabicDay": "21",
 				"Sunrise": {
-					"time": "07:20 AM",
+					"time": "07:20",
 					"clock": "AM",
 					"notification": true
 				},
 				"Fajr": {
 					"Adhaan": {
-						"time": "05:41 AM",
+						"time": "05:41",
 						"clock": "AM",
 						"notification": true
 					},
 					"Iqamah": {
-						"time": "06:00 AM",
+						"time": "06:00",
 						"clock": "AM",
 						"notification": true
 					}
 				},
 				"Dhuhr": {
 					"Adhaan": {
-						"time": "11:59 AM",
+						"time": "11:59",
 						"clock": "AM",
 						"notification": true
 					},
